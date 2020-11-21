@@ -6,7 +6,7 @@ The CheatBreaker.jar released on this repo has Lunar Cosmetics. To add your own,
 
 You can do this by right clicking the jar and opening it with WinRAR. Then, navigate to assets/minecraft/client/capes `or` wings/ and drag your texture there. If you are adding wings, make sure to add their preview texture (in cosmetics menu) in assets/minecraft/preview/client/wings.
 
-To start the API, you will need to change the SECRET value in the config.json file.
+To start the API, you will need to change the ``secret`` value in the config.json file.
 
 
 You can access the panel by going to
