@@ -4,7 +4,7 @@
     <img src="https://pbs.twimg.com/profile_images/972258553577725952/Kri-CZdW_400x400.jpg" alt="Logo" width="150" height="150">
   </a>
 
-  <h3 align="center">CheatBreaker Cosmetics API</h3>
+  <h3 align="center">CB Cosmetics API</h3>
 
   <p align="center">
     Welcome to the CheatBreaker Cosmetics API Wiki
