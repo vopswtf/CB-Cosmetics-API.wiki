@@ -1,3 +1,5 @@
+##Installation
+
 1. Clone the repo
 ```sh
 git clone https://github.com/ItsVops/CB-Cosmetics-API.git
