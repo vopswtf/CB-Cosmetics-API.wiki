@@ -1,6 +1,6 @@
 ### CheatBreaker Setup
 
-[CheatBreaker Version](http://www.mediafire.com/file/qjwvtzxq8o36fnc/CheatBreaker.zip/file)
+Download this [CheatBreaker Version](http://www.mediafire.com/file/qjwvtzxq8o36fnc/CheatBreaker.zip/file) and put it in your .minecraft/versions folder.
 
 Download [JByteMod Reborn](https://github.com/TerriblePanda/JByteMod-Reborn/releases/download/v1.9/JByteMod-Reborn.jar) and open the CheatBreaker.jar 
 file in the folder. Search `127.0.0.1` and replace those numbers with your IP Address or Domain that the API is hosted on!
